@@ -22,7 +22,7 @@ jobs:
       security-events: write
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Verify zero-dependency CycloneDX 1.5 SBOM & syntax
         run: |
@@ -44,7 +44,7 @@ jobs:
       contents: write
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Attach permanent SBOM + SHA-256 to GitHub Release
         env:
